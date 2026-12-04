@@ -1,0 +1,154 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background-color: #f4f6f8;
+  color: #1e293b;
+  display: flex;
+  justify-content: center;
+  padding: 24px 12px;
+}
+
+.app-container {
+  background: #ffffff;
+  width: 100%;
+  max-width: 520px;
+  padding: 24px;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+}
+
+h1 {
+  font-size: 1.5rem;
+  margin-bottom: 18px;
+  color: #0f172a;
+}
+
+.task-form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.task-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.task-form input:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.task-form button {
+  padding: 10px 16px;
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.task-form button:hover {
+  background-color: #1d4ed8;
+}
+
+.error-text {
+  color: #dc2626;
+  font-size: 0.85rem;
+  min-height: 18px;
+  margin-bottom: 10px;
+}
+
+.stats {
+  margin-bottom: 16px;
+}
+
+#task-count {
+  display: inline-block;
+  background-color: #eff6ff;
+  color: #1d4ed8;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.status-text {
+  text-align: center;
+  color: #64748b;
+  padding: 16px 0;
+  font-size: 0.95rem;
+}
+
+.task-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background-color: #fafafa;
+}
+
+.task-title {
+  flex: 1;
+  font-size: 0.95rem;
+  word-break: break-word;
+}
+
+.task-item.completed {
+  background-color: #f1f5f9;
+}
+
+.task-item.completed .task-title {
+  text-decoration: line-through;
+  color: #94a3b8;
+}
+
+.btn-group {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.btn-complete, .btn-delete {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 5px;
+  font-size: 0.82rem;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.btn-complete {
+  background-color: #16a34a;
+  color: #ffffff;
+}
+
+.task-item.completed .btn-complete {
+  background-color: #cbd5e1;
+  color: #334155;
+}
+
+.btn-delete {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
